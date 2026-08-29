@@ -8,7 +8,7 @@ queue_rules:
 pull_request_rules:
   - name: queue it
     conditions:
-      - totally-not-a-real-attribute=main
+      - base=main
     actions:
       queue:
         name: default
