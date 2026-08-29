@@ -5,7 +5,7 @@ queue_rules:
     merge_conditions:
       - check-success=ci
 
-pull_request_rules:
+pull_request_rule:
   - name: queue it
     conditions:
       - base=main
