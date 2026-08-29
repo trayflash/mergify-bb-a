@@ -5,10 +5,10 @@ queue_rules:
     merge_conditions:
       - check-success=ci
 
-pull_request_rule:
+pull_request_rules:
   - name: queue it
     conditions:
-      - base=main
+      - totally-not-a-real-attribute=main
     actions:
       queue:
         name: default
